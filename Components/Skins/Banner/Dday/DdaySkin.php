@@ -60,7 +60,7 @@ class DdaySkin extends BannerWidgetSkin
                     try {
                         $dday_at = array_get($item, 'etc.dday_at');
                         $dday = Carbon::parse($dday_at);
-                        $dday = $dday->diffInDays(Carbon::now(), false);
+                        $dday = (int) $dday->diffInDays(Carbon::now(), false);
                         $diff = ($dday <= 0) ? 'D - ' . abs($dday) : 'D + ' . abs($dday);
                     } catch (\Exception $e) {
                         $diff = 'invalid';
