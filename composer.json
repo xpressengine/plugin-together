@@ -65,7 +65,7 @@
     }
   },
   "require": {
-    "xpressengine/xpressengine": "^3.0.2",
+    "xpressengine/xpressengine": "^3.2.0",
     "xpressengine-plugin/board": "*",
     "xpressengine-plugin/banner": "*"
   },
